@@ -1,0 +1,3 @@
+PENGENALAN
+- di html, untuk menerima input data dari pengguna, kita bisa menggunakan html form
+- terdapat banyak sekali jenis input data yang bisan kita buat dengan html form, seperti teks, checkbox, selection, password, dan masih banyak lagi
