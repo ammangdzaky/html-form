@@ -1,0 +1,11 @@
+FORM TAG
+- form tag adalah tag dengan kata kunci form, yang digunakan sebagai bagian dari input informasi yang diberikan oleh pengguna
+- setiap kita ingin membuat inpus informasi dari pengguna, maka kita harus bungkus dalam form tag
+
+FORM ATTRIBUTE
+- name          -> berisi informasi nama form, nama form harus unik dalam satu file html
+- action        -> berisi url (bisa absolute/relative) kemana informasi form ini akan dikirim
+- enctype       -> berisi tipe data form, defaultnya "application/x-www-form-urlencoded", atau "multipart/form-data" jika input data berisi file
+- method        -> beisi aksi http method yang akan digunakan, jika "get" maka informasi akan dikirim sebagai query parameter di url, jika "post" 
+maka informasi akan dikirim di request body http
+- target        -> berisikan informasi dimana hasil form akan ditampilkan, defaultnya adalah "_self" (dihalaman yang sama), atau "_blank" (di halaman berbeda)
