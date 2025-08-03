@@ -1,0 +1,11 @@
+INPUT TAG
+- form tag hanya deklarasi bahwa kita akan membuat form berisi input data
+- sedangkan untuk detail input apa yang diperlukan, kita perlu menggunakan input tag
+
+INPUT ATTRIBUTE
+- name      -> digunakan untuk memberi nama input, nama input harus unik dalam form yang sama, tidak boleh ada yang sama
+- type      -> digunakan untuk memilih jenis input
+- value     -> untuk mrngubah nilai default dari input
+- disabled  -> untuk menjadikan input tidak aktif
+- readonly  -> untuk menjadikan input tidak bisa diubah
+- required  -> untuk menandai bahwa input wajib diisi
