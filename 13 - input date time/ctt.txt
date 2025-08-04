@@ -1,0 +1,3 @@
+INPUT DATE TIME
+- format value untuk datetime adalah yyyy-mm-ddThh:mm
+- sama seperti date, kita juga bisa membatasi minimal dan maximal
