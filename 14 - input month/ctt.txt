@@ -1,0 +1,3 @@
+INPUT MONTH
+- hanya tahun dan bulan (yyyy-mm)
+- juga bisa max min
