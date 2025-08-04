@@ -1,0 +1,8 @@
+FORM ACTION
+- untuk mengirim data di from, kita harus tentukan kemana semua data akan dikirim menggunakan attribute "action" pada form
+- kita juga bisa mennetukan jenis method, baik itu get atau post ketika mengirim input data
+
+MEMPROSES INPUT
+- untuk memproses input, kita harus menggunakan teknologi berbasis server di web server
+- html adalah halaman web yang ditampilkan di client (web browser) sehingga html tidak bisa digunakan untuk memproses input data dari form
+- untuk memproses data, kita harus menggunakan teknologi berbasis server, misalnya php, nodejs, java, dll
