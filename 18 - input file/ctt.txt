@@ -1,0 +1,3 @@
+INPUT FILE
+- saat kita membuat input dengan type file, maak agar form mengirim berkas file-nya, kita harus gunakan method post,
+dan juga enctype multipart/form-data
