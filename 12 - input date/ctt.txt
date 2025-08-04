@@ -1,0 +1,3 @@
+INPUT DATE
+- jika kita ingin mebngubah nilai value (nilai default) di input type date, kita bisa menggunakan format yyyy-mm-dd
+- untuk membatasi minimal dan maksimal tanggal yang dipilih, kita bisa menggunakan attribute min dan max
