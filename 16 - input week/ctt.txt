@@ -1,0 +1,4 @@
+INPUT WEEK
+- total minggu dalam satu tahun berkisar 52-53, itu artinya itu adalah maksimal nilai untuk WEEK
+- formatnya yyyy-Www (misal: 2025-W12)
+- juga bisa max min
