@@ -1,0 +1,3 @@
+INPUT TEXT
+- input text ditampilkan dalam bentuk satu baris, oleh karena itu kita tidak bisa menambahkan karakter enter pada input text
+- input text cocok untuk jenis input yang memang tidak lebih dari satu baris, atinya tidak membutuhkan karakter enter
