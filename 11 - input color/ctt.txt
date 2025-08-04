@@ -1,0 +1,3 @@
+INPUT COLOR
+- warna di html akan ditulis dalam bentuk hex code
+- contohnya kita bisa lihat daftar hex code warna di web : https://www.color-hex.com/
