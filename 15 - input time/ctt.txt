@@ -1,0 +1,3 @@
+INPUT TIME
+- jam dan menit (hh:mm)
+- juga bisa max dan min
