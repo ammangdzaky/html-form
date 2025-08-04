@@ -1,0 +1,2 @@
+PASSWORD
+- saat menggunakan type password, disarankan menggunakan method="post", agar passwordnya tidak keliatan di query parameter

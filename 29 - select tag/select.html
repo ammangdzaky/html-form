@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select</title>
+</head>
+<body>
+    <h1>Select</h1>
+
+    <form action="">
+        <label for="country">Pilih Negara : </label>
+        <select name="country" id="country">
+            <option value="indonesia">Negara Konoha</option> <!-- "Negara Konoha" yang ditampilkan, tetapi "indonesia" yang dikirim -->
+            <option value="malaisya">Negara Tukang Klaim</option>
+            <option value="default" selected> -- pilih negara --</option> <!-- selected artinya yang pertama kali ditampilkan -->
+            <option value="rusia">Rusia</option>
+        </select> <br><br>
+
+        <button type="submit">submit</button>
+
+    </form>
+
+    <hr>
+    
+    <p>dengan menggunakan select, kita juga bisa memilih beberapa pilihan seperti di checkbox, dengan menggunakan multiple</p>
+    <p>untuk menentukan seberapa besar tampilan di multiple, kita bisa menggunakan attribute size</p>
+    <p>ctt : geser kursor atau tekan ctrl jika memilih pilihan lebih dari 1</p>
+    
+    <form action="">
+        <label for="country">Pilih Negara : </label> <br>
+        <select name="country" id="country" multiple size="2">
+            <option value="indonesia">Negara Konoha</option> <!-- "Negara Konoha" yang ditampilkan, tetapi "indonesia" yang dikirim -->
+            <option value="malaisya">Negara Tukang Klaim</option>
+            <option value="rusia">Rusia</option>
+        </select> <br><br>
+        
+        <button type="submit">submit</button>
+        
+    </form>
+    
+    <hr>
+
+    <p>kita juga bisa menggunakan option group</p>
+    
+    <form action="">
+        <label for="hobby">daftar hobby : </label>
+        <select name="hobby" id="hobby">
+
+            <optgroup label="gaming">
+                <option value="ml">Mobile Legend</option>
+                <option value="pubg">Pubg</option>
+                <option value="ff">Free Fire</option>
+            </optgroup>
+
+            <optgroup label="lazy">
+                <option value="tidur" selected>Tidur</option>
+                <option value="makan">Makan</option>
+            </optgroup>
+
+            <optgroup label="olahraga">
+                <option value="joging">Joging</option>
+                <option value="hiking">Hiking</option>
+                <option value="sepeda">Sepeda</option>
+            </optgroup>
+        </select> <br> <br>
+
+        <button type="submit">submit</button>
+
+        
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

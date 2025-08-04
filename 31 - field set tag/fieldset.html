@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fieldset</title>
+</head>
+<body>
+    <h1>Fieldset</h1>
+    
+    <form action="" name="registration">
+        <h3>REGISTRATION</h3>
+        <fieldset>
+            <legend>Identity</legend> 
+            <label for="name">name : </label> <input type="text" name="name" id="name"> <br> <br>
+            <label for="email">email : </label> <input type="email" name="email" id="email"> <br> <br>
+            <label for="telephone">telephone : </label> <input type="tel" telephone="telephone" id="telephone" pattern="(62)[0-9]{11,11}"><br> <br> <br>
+        </fieldset>
+        <fieldset>
+            <legend>Address</legend>
+            <label for="road">road : </label> <input type="text" name="road" id="road"> <br> <br>
+            <label for="city">city : </label> <input type="text" name="city" id="city"> <br> <br>
+            <label for="province">province : </label> <input type="text" name="province" id="province"> <br><br><br>
+        </fieldset>
+        <button type="submit">submit</button>
+    </form>
+</body>
+</html>

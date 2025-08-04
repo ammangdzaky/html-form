@@ -1,0 +1,6 @@
+DATA LIST TAG
+- saat kita melakukan pencarian di google, kita sering melihat rekomendasi berupa autocomplete kata2 yang ingin kita cari
+- saat kita membuat input type text, kita bisa menambahkan sumber data yang bisa dijadikan sebagai rekomendasi inout value, juga auto complete
+- kita bisa menggunakan datalist tag
+- di dalam datalist tag, kita bisa gunakan option tag
+- untuk menghubungkab dari input type text ke datalist, kita bisa menggunakan attribute list yang mengacu ke id datalist

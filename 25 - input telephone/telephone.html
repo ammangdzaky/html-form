@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telephone</title>
+</head>
+<body>
+    <h1>Telephone</h1>
+
+    <form action="" method="post">
+        <h3>Registration</h3>
+
+        <label for="email">Email : </label>
+        <input type="email" name="email" id="email"> <br><br>
+
+        <label for="password">Password : </label>
+        <input type="password" name="password" id="password"> <br><br>
+
+        <label for="telephone">Phone Number : </label>
+        <input type="tel" name="phone" id="phone" pattern="(62)[0-9]{11,11}"> <!-- (62)[0-9]{11,11} -> ini regex --> <br><br> 
+
+        <input type="reset" value="reset">
+        <input type="submit" value="submit">
+
+    </form>
+</body>
+</html>

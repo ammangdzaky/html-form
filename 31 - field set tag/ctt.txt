@@ -1,0 +1,6 @@
+FIELD SET TAG
+- tag fieldset digunakan untuk membungkus / grouping beberapa input sehingga lebih mudah untuk dimengerti ketika dilihat pengguana
+- menggunakan fieldset tag sangat baik ketika misa input data sangat banyak, dan kita ognin melakukan grouping input data yang sesuai
+
+LEGEND TAG
+- kita bisa menambahkan informasi deskripsi group menggunakan legend tag

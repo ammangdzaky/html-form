@@ -1,0 +1,4 @@
+INPUT IMAGE
+- input type image bukan digunakan untuk berkas gambar, melainkan untuk membuat tombol submit namun berupa gambar
+- input type button, submit, atau reset menggunakan text untuk tombolnya, sedangkan image menggunakan gambar yang bisa kita ubah menggunakan attribute secara
+- misal : https://interactive-examples.mdn.mozilla.net/media/examples/login-button.png

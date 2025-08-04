@@ -1,0 +1,6 @@
+INPUT HIDDEN
+- input type hidden artinya input datanya tidak terlihat oleh pengguna web
+- biasanya input data hidden memang tidak dimaksudkan untuk diinputkan oleh pengguna, biasanya pada kasus-kasus tertentu input data hidden digunakan untuk
+informasi yang dibuat secara otomatis oleh web kita, dan tidak butuh diubah atau dilihat oleh pengguna
+- misal saat saya mengubah nama pengguna, kita juga mungkin harus tahu user_id dari pengguna, namun kita tidak mau user_id bisa diubah oleh pengguna,
+kita bisa menggunakan input type hidden untuk user_id nya

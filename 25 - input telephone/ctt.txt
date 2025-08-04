@@ -1,0 +1,4 @@
+INPUT TELEPHONE
+- berbeda dengan email atau number, aturan di input tel harus kita tentukan sendiri, hal ini karena format telepon tiap negara berbeda-berbeda
+- kita bisa mengubah aturan format nomor telepon menggunakan attribute pattern, dimana isinya harus berisi regular expression
+- materi regex akan dipelajari di kelas js, namun kita bisa menggunakan web : https://regexr.com/
